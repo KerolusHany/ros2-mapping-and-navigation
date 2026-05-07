@@ -14,6 +14,7 @@ The project is structured in three main phases:
   - Real-time localization using LIDAR
   - Autonomous navigation to goals
   - RViz visualization
+- **Video Demonstration**: [Watch here](https://youtu.be/Z7NixyPDW08)
 
 ### Phase 2: Path Recording
 - **Functionality**: Records robot odometry during navigation
